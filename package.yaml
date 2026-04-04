@@ -18,7 +18,7 @@ keywords:
 - discard
 - comments
 
-homepage: https://npm.im/postcss-remove-comments
+homepage: https://github.com/danielbayley/postcss-remove-comments#readme
 repository: danielbayley/postcss-remove-comments
 bugs: https://github.com/danielbayley/postcss-remove-comments/issues
 
