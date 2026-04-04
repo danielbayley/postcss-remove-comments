@@ -44,8 +44,9 @@ devEngines:
     name: node
     version: *node-version
   packageManager:
-    name: pnpm
+  - name: pnpm
     version: *pnpm-version
+  - name: npm
 packageManager: pnpm@10.33.0
 
 peerDependencies: &peerDependencies
