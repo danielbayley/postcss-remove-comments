@@ -1,5 +1,5 @@
 # https://docs.npmjs.com/cli/configuring-npm/package-json
-version: 0.0.0
+version: 0.1.0
 name: postcss-remove-comments
 description: Simple PostCSS plugin to remove comments.
 keywords:
